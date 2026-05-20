@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Medicine-Door-Delivery/static/css/main.47895d71.css",
+    "main.js": "/Medicine-Door-Delivery/static/js/main.56ae0e23.js",
+    "static/js/453.445c6c01.chunk.js": "/Medicine-Door-Delivery/static/js/453.445c6c01.chunk.js",
+    "index.html": "/Medicine-Door-Delivery/index.html",
+    "main.47895d71.css.map": "/Medicine-Door-Delivery/static/css/main.47895d71.css.map",
+    "main.56ae0e23.js.map": "/Medicine-Door-Delivery/static/js/main.56ae0e23.js.map",
+    "453.445c6c01.chunk.js.map": "/Medicine-Door-Delivery/static/js/453.445c6c01.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.47895d71.css",
+    "static/js/main.56ae0e23.js"
+  ]
+}
